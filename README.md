@@ -15,6 +15,8 @@ Each skill is a complete, repeatable workflow — the same processes we run for 
 
 The Product Title Optimizer used to be its own plugin ([big-flare/product-title-optimizer](https://github.com/big-flare/product-title-optimizer)). It now lives in this pack, without needing a separate Google Ads connector, and new versions ship here.
 
+Credit: some of the tabs in the google-ads-audit-analysis workbook are inspired by Mike Rhodes' excellent [PMax script](https://mikerhodes.com.au/scripts/pmax). His script does additional reports not covered in our skill. Well worth a look.
+
 More skills are added over time — watch the [Big Flare YouTube channel](https://www.youtube.com/channel/UCKEZmHEEOMuvT2PBU3owpQA) to see each one in action when it lands.
 
 ## What's a Claude skill?

@@ -79,6 +79,10 @@ Copying into `~/.claude/skills/` makes it available in every project. To keep it
 | `scripts/export-data.js` | The read-only Google Ads Script, for when Google Ads isn't connected |
 | `examples/` | Demo data for a fictional store, a sample Keyword Planner download, and the picture above |
 
+## Credit
+
+Some of the tabs in this workbook are inspired by Mike Rhodes' excellent [PMax script](https://mikerhodes.com.au/scripts/pmax). His script does additional reports not covered in this skill. Well worth a look.
+
 ## About Big Flare
 
 [Big Flare](https://bigflare.com) is a Google Ads agency for ecommerce brands. This skill is a working version of the analysis we run before we audit an account. More free skills are in the [Big Flare Skills Pack](https://github.com/big-flare/skills-pack), and each one gets a video on the [Big Flare YouTube channel](https://www.youtube.com/channel/UCKEZmHEEOMuvT2PBU3owpQA).
