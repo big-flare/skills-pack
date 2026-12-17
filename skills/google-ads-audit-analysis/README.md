@@ -12,7 +12,9 @@ Part of the [Big Flare Skills Pack](https://github.com/big-flare/skills-pack).
 
 ## Watch it in action
 
-Video coming soon.
+[![Google Ads Audit For Ecommerce With Claude (Free Skill)](https://img.youtube.com/vi/Ni1wvFZYI68/maxresdefault.jpg)](https://www.youtube.com/watch?v=Ni1wvFZYI68)
+
+[Google Ads Audit For Ecommerce With Claude (Free Skill)](https://www.youtube.com/watch?v=Ni1wvFZYI68): Daryl Mander audits an ecommerce Google Ads account with Claude and this skill.
 
 ## What you get
 
